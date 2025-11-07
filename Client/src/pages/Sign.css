@@ -1,0 +1,195 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+html, body, #root {
+  width: none;
+  height: none;
+  overflow: hidden;
+  justify-content: center;
+}
+
+body {
+  background-color: #f5f6f8;
+  color: #222
+}
+
+.created-by{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f6f8;
+}
+
+
+.login-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  /* height: 400px; */
+  text-align: center;
+}
+
+.title {
+  color: #111;
+  font-size: 20px;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: rgba(0, 0, 0, 0.825);
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.login-form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 10px;
+  color: black;
+  border: 1px solid #ccc;
+  background-color: azure;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #0077b6;
+  outline: none;
+}
+
+.password-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-link {
+  font-size: 10px;
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: flex-start;
+  font-size: 10px;
+  margin-bottom: 15px;
+}
+
+.checkbox-container input {
+  margin-top: 5px;
+  margin-right: 8px;
+}
+
+.checkbox-container a {
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.checkbox-container a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  width: 100%;
+  background-color: #000;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #333;
+}
+
+.switch-text {
+  font-size: 10px;
+  margin-top: 10px;
+
+  color: #555;
+}
+
+.switch-text a {
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.switch-text a:hover {
+  text-decoration: underline;
+}
+
+.admin-text {
+  font-size: 10px;
+  /* margin-top: -10px; */
+  color: #555;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 10px;
+  color: #666;
+}
+
+.footer-links {
+  margin-top: 5px;
+}
+
+.footer-links a {
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    width: 80%;
+    height: 80%;
+    padding: 25px;
+  }
+}
+
+.checkbox-container{
+  background-color: azure;
+}
